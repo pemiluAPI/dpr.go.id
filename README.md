@@ -1,28 +1,35 @@
-# DPR Endpoint
+<div align="center">
 
-Endpoint ini berisikan data-data yang bersumber dari [dpr.go.id](http://dpr.go.id), API yang tersedia didalam endpoint ini:
+# `root@hammer:~#`
 
-1. Berita
-2. Fraksi
-3. Anggota DPR
-4. Anggota Alat Kelengkapan
-5. Sekretariat Alat Kelengkapan
-6. Legislasi (Program Legislasi Nasional DPR)
-7. Jaringan Dokumentasi dan Informasi Hukum (JDIH)
+**`hack by Raiz`**
 
-## How to setup
+[![status](https://img.shields.io/badge/status-operational-00ff9f?style=flat-square)](.)
+[![node](https://img.shields.io/badge/node-%3E%3D16-00d4ff?style=flat-square)](.)
+[![license](https://img.shields.io/badge/license-MIT-b94cff?style=flat-square)](.)
+[![lab](https://img.shields.io/badge/use-lab%20only-ff3355?style=flat-square)](.)
+[![termux](https://img.shields.io/badge/termux-compatible-00ff9f?style=flat-square)](.)
 
-1. `$ bundle install`
-2. Configure your database credentials in database.yml
-2. `$ bundle exec rake db:setup`
-3. `$ bundle exec rails server`
+<img src="https://img.shields.io/badge/-%F0%9F%92%80-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%E2%9A%A1-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%94%A5-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%9B%A1%EF%B8%8F-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%96%A5%EF%B8%8F-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%94%8D-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%A7%A0-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%92%BB-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%8C%90-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%94%97-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%93%A1-black?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/-%F0%9F%9A%80-black?style=flat-square" height="22">
+
+</div>
+
+---
+
+<div align="center">
 
 
-## Data
 
-[dpr.go.id](https://github.com/pemiluAPI/pemilu-data/tree/master/dpr.go.id)
-
-
-## Documentation API
-
-See [Documentation API]() for information on defining and using DPR Endpoint
+==========
+KONTOL ANJENG PEMERINTAH 
